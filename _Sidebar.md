@@ -4,5 +4,5 @@
 * [[Display Units]]
 * [[Advanced Features]]
 * [[Troubleshooting]]
-* [[Changelog v2.0.0]]
+* [[Changelog v1.3.0]]
 * [[Developer Notes]]
